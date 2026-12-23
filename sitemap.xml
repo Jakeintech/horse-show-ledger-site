@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/</loc></url>
-  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/support.html</loc></url>
-  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/press.html</loc></url>
-  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/privacy-policy.html</loc></url>
-  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/terms.html</loc></url>
+  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/horse-show-expense-tracker.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/support.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/press.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/privacy-policy.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://jakeintech.github.io/horse-show-ledger-site/terms.html</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>

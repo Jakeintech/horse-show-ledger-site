@@ -1,3 +1,3 @@
 # Horse Show Ledger site
 
-Privacy, support, terms and press pages, served by GitHub Pages.
+Home, expense guide, privacy, support, terms and press pages, served by GitHub Pages.
